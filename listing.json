@@ -1,0 +1,87 @@
+{
+  "name": "thesisfit",
+  "displayName": "Thesis Format & Word Template · ThesisFit",
+  "displayNameShort": "Thesis Format · ThesisFit",
+  "displayNameZh": "毕业论文排版与论文格式调整 · ThesisFit",
+  "displayNameMiniZh": "论文排版·ThesisFit",
+  "description": "Thesis format and Word template fitting: apply your school's thesis template, build the table of contents, chapter headers, figure captions, and format references to GB/T 7714 (2015 or 2025). Your .docx files are processed on your computer.",
+  "descriptionZh": "毕业论文排版与论文格式调整：把论文一键套进学校 Word 论文模板，自动生成目录、分章页眉和图表题注编号，参考文献格式统一为 GB/T 7714（2015/2025 可选）；文件在本机解析和生成。",
+  "capabilities": [
+    "Map every heading and paragraph of your draft onto your university's Word template",
+    "Build the table of contents, chapter sections and odd/even page headers",
+    "Number figure and table captions automatically by chapter",
+    "Unify references to GB/T 7714, choosing the 2015 or 2025 edition",
+    "Files are parsed and written on your computer; only paragraphs it cannot classify go to your own AI model"
+  ],
+  "capabilitiesZh": [
+    "把论文稿的各级标题和正文一键映射到学校 Word 模板",
+    "自动生成目录，按章分节，设置奇偶页不同的页眉",
+    "图表题注按章自动编号",
+    "参考文献统一为 GB/T 7714，可选 2015 或 2025 版",
+    "文件在本机解析和生成，只有认不准的段落交给你正在用的模型确认"
+  ],
+  "keywords": [
+    "毕业论文排版",
+    "论文排版",
+    "论文格式调整",
+    "论文格式",
+    "毕业论文格式",
+    "论文模板",
+    "参考文献格式",
+    "thesis format",
+    "thesis template",
+    "thesis",
+    "dissertation",
+    "word",
+    "docx",
+    "reference",
+    "citation",
+    "gb/t 7714",
+    "bibliography",
+    "table of contents",
+    "deepseek",
+    "mcp",
+    "thesisfit",
+    "毕业论文",
+    "学校模板",
+    "目录生成",
+    "格式精灵"
+  ],
+  "coreTerms": [
+    "thesis"
+  ],
+  "githubTopics": [
+    "thesis",
+    "dissertation",
+    "thesis-template",
+    "word",
+    "docx",
+    "citation",
+    "bibliography",
+    "gb-t-7714",
+    "reference-formatting",
+    "references",
+    "academic",
+    "university",
+    "ooxml",
+    "dsh-plugin",
+    "deepseek",
+    "mcp",
+    "mcp-server",
+    "ai-agent",
+    "claude-code",
+    "cursor"
+  ],
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/thesisfit.html",
+  "repository": "https://github.com/zhiyuanvision-lang/thesis-format-word-template-thesisfit",
+  "packageNames": {
+    "harness": "dsh-thesis-format-word-template-thesisfit",
+    "mcp": "thesis-format-word-template-thesisfit-mcp"
+  },
+  "category": "productivity"
+}
