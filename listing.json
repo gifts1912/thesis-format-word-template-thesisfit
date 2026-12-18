@@ -6,6 +6,7 @@
   "displayNameMiniZh": "论文排版·ThesisFit",
   "description": "Thesis format and Word template fitting: apply your school's thesis template, build the table of contents, chapter headers, figure captions, and format references to GB/T 7714 (2015 or 2025). Your .docx files are processed on your computer.",
   "descriptionZh": "毕业论文排版与论文格式调整：把论文一键套进学校 Word 论文模板，自动生成目录、分章页眉和图表题注编号，参考文献格式统一为 GB/T 7714（2015/2025 可选）；文件在本机解析和生成。",
+  "githubDescription": "Thesis format & Word template plugin for DeepSeek Harness, VS Code, Cursor & Claude Code. DeepSeek Harness 毕业论文排版与论文格式调整插件：apply your school's template, build the table of contents, headers and captions, format references to GB/T 7714. Runs locally.",
   "capabilities": [
     "Map every heading and paragraph of your draft onto your university's Word template",
     "Build the table of contents, chapter sections and odd/even page headers",
