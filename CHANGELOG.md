@@ -2,6 +2,17 @@
 
 ## Unreleased
 
+## 0.1.7 (2026-12-19)
+
+- Checked in Word and WPS, and fixed what showed up: the contents title no longer lists itself in the table of contents, the contents page has its own header, the last line before each section break is no longer stretched, and unnumbered titles (abstract, references) no longer show a 0 in the header when the template numbers its headings.
+- New short description and search keywords.
+- More reliable with files written by other programs: the XML reader is now saxes, parts are found regardless of letter case or percent-escapes, and Strict Open XML files are refused with advice to save as a normal .docx.
+- The table of contents is written the way Word writes its own (a Table of Contents content control, entries linked to headings, PAGEREF page numbers), so Word offers "Update table" and WPS shows dotted leaders.
+- Content brought over from the draft keeps working: numbering on copied styles and in footnotes, unique bookmark and picture ids.
+- References: translators, edition notes, report numbers, patent pages and carriers such as [M/CD] are kept; names already written as "Family Initials" and institution names are no longer rearranged; a reference split over two paragraphs is joined. [DS] is no longer changed to [DB] for the 2015 edition.
+- A content check: body text, tables, headings and captions must read the same before and after formatting, and a reference that would lose content is left as written and listed.
+- Phone numbers with +86 or separators are now masked.
+
 ## 0.1.6 (2026-12-17)
 
 - The DeepSeek Harness package now names its source repository, so the Harness plugin list can show its version and downloads.
