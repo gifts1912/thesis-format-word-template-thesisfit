@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+## 0.1.8 (2026-12-20)
+
+- Buying by card (outside mainland China): the card form starts loading as soon as the Pro window or the account panel appears, comes back into the panel by itself when it was slow to load, and is drawn dark in a dark panel.
+- VS Code: the card payment page opens in the editor's own browser tab (VS Code 1.109 or later) instead of sending you to the system browser.
+- An account that already has Pro is no longer handed an unpaid order.
+
+
 ## 0.1.7 (2026-12-19)
 
 - Checked in Word and WPS, and fixed what showed up: the contents title no longer lists itself in the table of contents, the contents page has its own header, the last line before each section break is no longer stretched, and unnumbered titles (abstract, references) no longer show a 0 in the header when the template numbers its headings.
