@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+## 0.1.11 (2026-12-22)
+
+- Free without sign-in: inspecting school templates (including built-in GB/T 7713.1 undergraduate and graduate standard templates), reading your thesis draft, confirming uncertain paragraphs and references, and previewing the full layout and OOXML read-back verification report. Exporting the formatted `.docx` file or formatting a standalone reference list needs Pro (¥29.9 lifetime in mainland China / $5 lifetime elsewhere, 7-day full refund).
+- The page no longer opens the purchase dialog by itself: it appears only when you download the formatted `.docx` or format a standalone reference list, and says what is free and what the step needs.
+- The payment window can switch between WeChat Pay (¥29.9) and a bank card ($5) in one click.
+- Improved accessibility labels, WCAG 2.1 AA light/dark contrast, double-submit protection, and Windows workspace file paths.
+
 ## 0.1.10 (2026-12-21)
 
 - Recommendations: the panel offers other Yunfan tools at the same three moments as every Yunfan plugin: right after a task finishes, after a result has been on screen for a few seconds, and in the account panel's "More tools" list. One card at a time, dismissable with one click, never while you are typing or while a problem needs your attention.
