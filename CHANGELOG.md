@@ -1,6 +1,15 @@
 # Changelog
 
-## Unreleased
+## 0.1.12 (2026-12-22)
+
+- Signing in now lasts on computers where the plugin cannot write to the home folder, such as inside a sandbox: Pro no longer shows as locked again after you paid or signed in.
+- Open a thesis and click the ThesisFit button: the page takes that .docx and shows its layout report straight away. The button now appears on .docx files only, and only files inside the session's folder are read.
+- The first screen is one button, "Choose my thesis (.docx)", with drag and drop. Choosing a file is the only step: the report appears by itself. The generic undergraduate template is used until you pick another; reference standard, caption numbers, page header and chapter start moved to "More settings".
+- "Upload school template" (.docx or .dotx): uploaded templates are kept on this computer (`~/.thesisfit/templates/`), can be picked again next time and deleted. Changing the template formats the same thesis again and keeps what you already confirmed.
+- The report comes first and is written in plain words; items to confirm stay below it, and the report updates when you confirm one or change a setting.
+- The example is secondary, and its result has a "Use my own thesis" button on top.
+- Command line and chat tools: without Pro, `build` / `build_formatted_thesis` now return the same full free report as the page (exit code 0, `"preview": true`, no file written). Only the finished .docx needs Pro, as before.
+- Anonymous counts (names only, never file names or content) now tell the example apart from your own thesis, and record why a file could not be read as a category.
 
 ## 0.1.11 (2026-12-22)
 
