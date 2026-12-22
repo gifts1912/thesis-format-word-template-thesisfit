@@ -1,5 +1,30 @@
 # Changelog
 
+## 0.1.14 (2026-12-22)
+
+- New flow: add your school's template and your thesis, press "Format my thesis", and see what was wrong with a before/after picture for each problem. The built-in example is gone.
+- Every paragraph is now compared with the template: fonts, size, bold, alignment, line spacing, space before and after, indents, page size and margins, header text, page numbers, table of contents, typed heading and caption numbers, reference style, spaces and blank lines used as layout.
+- Pay per thesis: ¥9.9 in mainland China, $2.99 elsewhere, paid once, no renewal, 7-day full refund. The problems and the first three comparisons are free. After paying, the same thesis can be formatted again for a year without paying: after edits, with another template, or only some parts. Lifetime purchases made earlier keep working for every thesis.
+- Edited versions of a paid thesis are recognised from a fingerprint of the text made on your computer. Only the fingerprint is sent, never the title, author, file name or text.
+- Format only some parts: headings, body text, captions or references. The rest keeps the look it has in your draft. Also in the command line (`--modules`) and chat tools (`modules`).
+- The whole formatted thesis can be previewed on the page before opening it in Word.
+- "Save next to my thesis" writes the formatted file into the thesis's folder and shows where it went (in VS Code and Cursor it is the main button, since the editor has no download). An existing file is never overwritten.
+- Fixed: a thesis with automatic equation numbers could not be formatted at all.
+- Tried with two real school templates and three real theses. Fixed from that: a caption number typed with a non-breaking hyphen stopped the whole thesis; some lists copied from newer Word files made a file Word could not open; placeholder text of the template ("论文题目（宋体，小五）") was printed in every page header or after the page number (the header now shows your thesis title); the contents title kept Word's default blue; English text took a Chinese font when the template's sample did.
+- Fixed: before/after pictures stayed empty for theses saved by Word itself. Such files carry marks our test drafts did not have.
+- Fixed: with a template that has a different header for each part, the last one ("About the author") was printed on every even page. The header now comes from the template's chapter pages.
+- Fixed: with some templates sections were numbered 1.3, 1.4, 1.5 instead of 1.1, 1.2, 1.3, and "附录Ⅰ" was counted as a chapter.
+- The cover keeps the margins of your draft, so its lines stay on one page. Mixed chapter numbers ("1 绪论", then "第2章") are pointed out.
+- Requirements written in a template's samples, such as "正文（宋体，小四，首行空两格）", are now followed directly.
+- Short lines you centred yourself (algorithm titles, formulas on their own line) stay centred.
+- References exported by EndNote and PubMed ("Smith LA. … Operations Research 1984;32:380-9") are now rewritten to GB/T 7714, and "Smith LA" is no longer read as given name "Smith". Organisation names in capitals are left as they are.
+- Outdated figure and table numbers in the text are listed in one line instead of one line each.
+- Fixed: lists of figures and tables were removed as if they were the old table of contents.
+- Fixed: "北京，某某出版社，2018" (a comma instead of the colon after the place) is now corrected in references.
+- You are told when the text says "图1.1" and the caption says "图1-1"; the text itself is never changed.
+- When a font the template asks for is not installed, the comparison says so, since both pictures then look alike.
+- When you edit the thesis in Word and come back, the page says so; confirmations are kept for text that did not change.
+
 ## 0.1.13 (2026-12-22)
 
 - The Pro window is shorter: it no longer links to the page of the plugin you already have.

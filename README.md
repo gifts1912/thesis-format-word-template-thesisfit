@@ -56,7 +56,7 @@ Thesis format and Word template fitting: fit a thesis or dissertation to your sc
 | --- | --- |
 | Cursor、Claude Code、Codex | `node dist/bin/thesisfit.cjs install` 登记 MCP 服务，对模型说“把论文按学校模板排版”。工具：`prepare_thesis_format`、`get_format_batch`、`submit_format_answers`、`build_formatted_thesis`、`format_references`、`inspect_thesis_template`、`open_thesisfit_panel` |
 | DeepSeek Harness | 插件包 `dsh-thesis-format-word-template-thesisfit`：模型技能、右侧栏页面、`/thesisfit template=<学校模板> draft=<论文稿>` 指令 |
-| 本机页面 | `thesisfit serve`：选好论文（按钮、拖放、当前文件夹）就直接出排版报告，不用再点；默认用通用模板（本科，可换硕博），能上传学校模板（存在本机，下次直接选，可删除）；报告先给内容核对结果（逐段比对了多少段、多少字，哪些没有比对）；论文改过后切回页面会提醒，一点再排，文字没变的确认项沿用，并说明和上一稿相比多了少了什么；人工确认、下载 docx、单独统一参考文献；“看示例”用的是随包的虚构模板和论文稿 |
+| 本机页面 | `thesisfit serve`：放进学校模板和论文（按钮、拖放、当前文件夹里现成的；没有学校模板可以先选通用的本科或硕博模板），点“开始排版”。先列出和模板不一致的地方，每条都有排版前后的对比图；没付款时看前三条和其余问题各有几条，付款后看全部、预览整篇、下载 .docx。上传的模板存在本机，下次直接选，可删除；论文改过后切回页面会提醒，一点再排，文字没变的确认项沿用；可以只排标题、正文、图表标题、参考文献里的某几部分 |
 | 命令行 | 见下 |
 
 ```sh
@@ -66,10 +66,9 @@ thesisfit answer --job <编号> --answers answers.json --json             # 交�
 thesisfit batch --job <编号> --json                                    # 还要确认的项（含被退回的）
 thesisfit build --job <编号> [--out 输出.docx] --json                  # 生成并回读校验
 thesisfit refs --file 参考文献.txt --edition 2025                       # 只统一参考文献；有拆不了的退出码 1
-thesisfit demo                                                         # 用虚构示例跑一遍
 ```
 
-排版选项（prepare / build 都能给）：`--edition 2015|2025`、`--caption-numbering chapter|continuous`、`--caption-separator -|.`、`--chapter-start nextPage|oddPage`、`--header chapter|template`、`--chapter-header-on odd|even`、`--header-text <文字>`、`--no-toc`、`--toc-levels 1-3`、`--cover draft|template`、`--citations keep|superscript`、`--punctuation half|gb`。
+排版选项（prepare / build 都能给）：`--modules headings,body,captions,references`（只排写出来的部分，其他部分保留论文里原来的样子；页面设置、页眉页码和目录总是按模板）、`--edition 2015|2025`、`--caption-numbering chapter|continuous`、`--caption-separator -|.`、`--chapter-start nextPage|oddPage`、`--header chapter|template`、`--chapter-header-on odd|even`、`--header-text <文字>`、`--no-toc`、`--toc-levels 1-3`、`--cover draft|template`、`--citations keep|superscript`、`--punctuation half|gb`。
 
 回答格式：段落 `{"id":"P024","role":"h1|h2|h3|h4|body|caption","quote":"这一段开头的原文"}`；参考文献 `{"id":"R005","fields":{"type":"J","authors":["…"],"title":"…","container":"…","year":"…"}}`，拆不了就 `{"id":"R005","skip":true}`。
 

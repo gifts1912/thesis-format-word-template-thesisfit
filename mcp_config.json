@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "thesis-format-word-template-thesisfit-mcp@0.1.13",
+        "thesis-format-word-template-thesisfit-mcp@0.1.14",
         "mcp"
       ]
     }
