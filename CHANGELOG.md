@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.1.13 (2026-12-22)
+
+- The Pro window is shorter: it no longer links to the page of the plugin you already have.
+- New users see one recommendation of NoteHandoff, our free AI notes app, the first time they open the panel. It appears once per computer, and "don't recommend this" turns it off.
+- Recommendations of NoteHandoff share one card design.
+- New page layout. The start screen shows what to do and why it is safe: choose a thesis, processed on this computer, the original is not changed. Theses in the current folder and earlier ones are listed there and open with one click; the ones you edited since are marked.
+- The report opens with the content check: how many paragraphs, tables, headings and captions were compared before and after, and how many characters. What was not compared word by word (footnotes, content controls) is said there too. The same line is in the command line and chat report.
+- After the report, the thesis stays in a bar at the top: format again, or pick another. When you edit and save the thesis in Word and come back, the page says so. The new report says what changed in numbers since the last draft.
+- Confirmations are kept when you edit the thesis and format it again: an item whose text is exactly the same and unique is not asked again. Before, any edit meant confirming everything again.
+- School template: its own card with a badge (generic or school), where to find your school's template, and a one-click suggestion when the current folder has one. Opening an earlier report selects the template it used.
+- DeepSeek Harness: the start hint has one button, "Pick a thesis, get a free report". The example is on the page.
+
 ## 0.1.12 (2026-12-22)
 
 - Signing in now lasts on computers where the plugin cannot write to the home folder, such as inside a sandbox: Pro no longer shows as locked again after you paid or signed in.

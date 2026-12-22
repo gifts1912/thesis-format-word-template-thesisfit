@@ -56,7 +56,7 @@ Thesis format and Word template fitting: fit a thesis or dissertation to your sc
 | --- | --- |
 | Cursor、Claude Code、Codex | `node dist/bin/thesisfit.cjs install` 登记 MCP 服务，对模型说“把论文按学校模板排版”。工具：`prepare_thesis_format`、`get_format_batch`、`submit_format_answers`、`build_formatted_thesis`、`format_references`、`inspect_thesis_template`、`open_thesisfit_panel` |
 | DeepSeek Harness | 插件包 `dsh-thesis-format-word-template-thesisfit`：模型技能、右侧栏页面、`/thesisfit template=<学校模板> draft=<论文稿>` 指令 |
-| 本机页面 | `thesisfit serve`：选好论文（按钮、拖放、当前文件夹）就直接出排版报告，不用再点；默认用通用模板（本科，可换硕博），能上传学校模板（存在本机，下次直接选，可删除）；人工确认、下载 docx、单独统一参考文献；“看示例”用的是随包的虚构模板和论文稿 |
+| 本机页面 | `thesisfit serve`：选好论文（按钮、拖放、当前文件夹）就直接出排版报告，不用再点；默认用通用模板（本科，可换硕博），能上传学校模板（存在本机，下次直接选，可删除）；报告先给内容核对结果（逐段比对了多少段、多少字，哪些没有比对）；论文改过后切回页面会提醒，一点再排，文字没变的确认项沿用，并说明和上一稿相比多了少了什么；人工确认、下载 docx、单独统一参考文献；“看示例”用的是随包的虚构模板和论文稿 |
 | 命令行 | 见下 |
 
 ```sh
