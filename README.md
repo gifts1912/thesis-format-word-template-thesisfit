@@ -56,7 +56,7 @@ Thesis format and Word template fitting: fit a thesis or dissertation to your sc
 | --- | --- |
 | Cursor、Claude Code、Codex | `node dist/bin/thesisfit.cjs install` 登记 MCP 服务，对模型说“把论文按学校模板排版”。工具：`prepare_thesis_format`、`get_format_batch`、`submit_format_answers`、`build_formatted_thesis`、`format_references`、`inspect_thesis_template`、`open_thesisfit_panel` |
 | DeepSeek Harness | 插件包 `dsh-thesis-format-word-template-thesisfit`：模型技能、右侧栏页面、`/thesisfit template=<学校模板> draft=<论文稿>` 指令 |
-| 本机页面 | `thesisfit serve`：放进学校模板和论文（按钮、拖放、当前文件夹里现成的；没有学校模板可以先选通用的本科或硕博模板），点“开始排版”。先列出和模板不一致的地方，每条都有排版前后的对比图；没付款时看前三条和其余问题各有几条，付款后看全部、预览整篇、下载 .docx。上传的模板存在本机，下次直接选，可删除；论文改过后切回页面会提醒，一点再排，文字没变的确认项沿用；可以只排标题、正文、图表标题、参考文献里的某几部分 |
+| 本机页面 | `thesisfit serve`：先放学校模板（没有的话先选通用的本科或硕博模板），再放论文（按钮、拖放、当前文件夹里现成的都行），点“照模板排我的论文”。先列出和模板不一致的地方，每条都有排版前后的对比图；没付款时看前三条和其余问题各有几条，付款后看全部、预览整篇、下载 .docx。上传的模板存在本机，下次直接选，可删除；论文改过后切回页面会提醒，一点再排，文字没变的确认项沿用；可以只排标题、正文、图表标题、参考文献里的某几部分 |
 | 命令行 | 见下 |
 
 ```sh
@@ -130,8 +130,8 @@ Free and paid DeepSeek Harness / VS Code / Cursor / Claude Code plugins from the
 - **[ER Diagram & SQL Migration Risk · SchemaDock](https://github.com/gifts1912/SchemaDock)** — 数据库ER图与SQL迁移风险检查 · SchemaDock
 - **[Citation & Reference Checker · CiteProof](https://github.com/gifts1912/citation-reference-checker-citeproof)** — 参考文献核查与虚假引用检查 · CiteProof
 - **[Duplicate Invoice & Expense Report · InvoSift](https://github.com/gifts1912/invoice-duplicate-expense-report-invosift)** — 电子发票查重与报销表 · InvoSift
-- **[AIGC Check & AI Detector · AigcCheck](https://github.com/gifts1912/aigc-check-ai-detector-aigccheck)** — 论文AI率自查与论文改写 · AigcCheck
 - **[Thesis Defense PPT & Slides · DefenseDeck](https://github.com/gifts1912/thesis-defense-ppt-defensedeck)** — 论文答辩PPT与开题报告PPT · DefenseDeck
+- **[Research Paper & PDF Translator · PaperLucid](https://github.com/gifts1912/pdf-translator-research-paper-translation-bilingual-paperlucid)** — 英文论文翻译与PDF文献翻译 · PaperLucid
 - **[Journal Figure & Three-Line Table · PaperPlot](https://github.com/gifts1912/scientific-figure-three-line-table-paperplot)** — 论文作图与三线表 · PaperPlot
 - **[Resume Optimizer & JD Match · CVTailor](https://github.com/gifts1912/resume-optimizer-jd-match-cvtailor)** — 简历优化与JD岗位匹配 · CVTailor
 - **[Payslip Generator & Payroll Split · PaySlice](https://github.com/gifts1912/payslip-payroll-split-payslice)** — 工资条拆分与工资表加密 · PaySlice

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.17 (2026-12-24)
+
+- The page now goes step by step: first the school template, then the thesis, which is re-formatted to match it. Only the step you are at is open; the button to start appears once both files are there. A thesis opened from a document is kept while you pick the template.
+- In DeepSeek Harness, when a conversation reaches the paid step, the payment page now opens beside the chat on that same piece of work, and the answer ends with the price and a link to it. Before, the answer only named a command to run.
+- After paying, say “continue” in the conversation, or download the file on the page that opened.
+
 ## 0.1.16 (2026-12-23)
 
 - Fixed: when an AI agent ran this tool from a conversation, the anonymous usage count was not sent. Nothing is sent from Claude, as before.
