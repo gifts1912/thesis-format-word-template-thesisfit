@@ -3,7 +3,7 @@
   "name": "com.zhiyuanv/thesisfit",
   "title": "Thesis Format & Word Template · ThesisFit",
   "description": "Thesis format and Word template fitting: apply your school's template, build the contents table.",
-  "version": "0.1.17",
+  "version": "0.1.18",
   "websiteUrl": "https://zhiyuanv.com/thesisfit.html",
   "icons": [
     {
@@ -19,7 +19,7 @@
     {
       "registryType": "npm",
       "identifier": "thesis-format-word-template-thesisfit-mcp",
-      "version": "0.1.17",
+      "version": "0.1.18",
       "transport": {
         "type": "stdio"
       },

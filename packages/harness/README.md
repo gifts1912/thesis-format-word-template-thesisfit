@@ -10,3 +10,5 @@ Fit a thesis draft into your school's Word template inside DeepSeek Harness:
 Files are parsed and written on your computer; only uncertain paragraphs (phone numbers, student IDs, ID numbers and e-mail addresses masked) and unsplittable references go to your model. When Word asks to update fields, answer Yes; in WPS, right-click the TOC and update the field. Check the result against your school's rules.
 
 https://zhiyuanv.com/thesisfit.html
+
+To open it without a file, click “+” in the right sidebar and pick the **ThesisFit** card.
