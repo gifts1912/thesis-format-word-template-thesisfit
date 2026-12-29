@@ -2,6 +2,8 @@
 
 Thesis format and Word template fitting: fit a thesis or dissertation (.docx) to your school Word template, auto-build table of contents, section page numbers, headers, captions and GB/T 7714 bibliography locally.
 
+![ThesisFit Live UI Demo](https://www.zhiyuanv.com/gifs/demo-thesisfit-en.gif)
+
 ## Features
 
 - Map every heading and paragraph of your draft onto your university's Word template
@@ -13,6 +15,8 @@ Thesis format and Word template fitting: fit a thesis or dissertation (.docx) to
 # 毕业论文排版与论文格式调整 · ThesisFit
 
 把论文稿套进学校的 Word 论文模板：各级标题、正文、图表题注换成模板里的样式，按章分节、前置部分和正文分别编页码，奇偶页页眉不同且自动显示章标题，目录和题注编号都是 Word 的域，参考文献统一成 GB/T 7714—2015 或 2025。导师改了一轮，再排一遍就行。结果仅供参考，提交前请对照学校的格式要求复核。
+
+![论文排版·ThesisFit 真实界面演示](https://www.zhiyuanv.com/gifs/demo-thesisfit-zh.gif)
 
 ## 能做什么
 
