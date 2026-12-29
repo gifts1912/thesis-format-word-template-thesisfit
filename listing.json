@@ -4,9 +4,9 @@
   "displayNameShort": "Thesis Format · ThesisFit",
   "displayNameZh": "毕业论文排版与论文格式调整 · ThesisFit",
   "displayNameMiniZh": "论文排版·ThesisFit",
-  "description": "Thesis format and Word template fitting: fit a thesis or dissertation to your school's template, build the table of contents, section page numbers, chapter headers and figure captions, format the bibliography and citations to GB/T 7714.",
-  "descriptionZh": "毕业论文排版与论文格式调整：本科、硕士、博士学位论文和毕业设计一键排版，把论文稿套进学校模板，自动生成目录、分节页码、奇偶页页眉和图表题注编号，参考文献格式按国标 GB/T 7714 统一；文件在本机处理。",
-  "githubDescription": "Thesis format & Word template plugin for DeepSeek Harness, VS Code, Cursor & Claude Code. DeepSeek Harness 毕业论文排版与论文格式调整插件：apply your school's template, build the table of contents, headers and captions, format references to GB/T 7714. Runs locally.",
+  "description": "Thesis format and Word template fitting: fit a thesis or dissertation (.docx) to your school Word template, auto-build table of contents, section page numbers, headers, captions and GB/T 7714 bibliography locally.",
+  "descriptionZh": "毕业论文排版与论文格式调整：本科硕博毕业设计与学位论文自动排版，套入学校论文模板调整毕业论文格式，目录生成、分节页码、页眉和图表编号自动到位，参考文献按GB/T 7714统一；本机处理。",
+  "githubDescription": "Thesis Format & Word Template · ThesisFit for DeepSeek Harness, Cursor & Claude Code. 毕业论文排版与论文格式调整：本科硕博毕业设计与学位论文自动排版，套入学校论文模板调整毕业论文格式，目录生成、分节页码、页眉和图表编号自动到位，参考文献按GB/T 7714统一；本机处理。",
   "capabilities": [
     "Map every heading and paragraph of your draft onto your university's Word template",
     "Build the table of contents, chapter sections, section page numbers and odd/even page headers",
