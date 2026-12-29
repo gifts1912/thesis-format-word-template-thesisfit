@@ -1,6 +1,6 @@
 # Thesis Format & Word Template · ThesisFit
 
-Thesis format and Word template fitting: fit a thesis or dissertation to your school's template, build the table of contents, section page numbers, chapter headers and figure captions, format the bibliography and citations to GB/T 7714.
+Thesis format and Word template fitting: fit a thesis or dissertation (.docx) to your school Word template, auto-build table of contents, section page numbers, headers, captions and GB/T 7714 bibliography locally.
 
 ## Documentation
 
