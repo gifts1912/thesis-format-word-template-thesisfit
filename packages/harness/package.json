@@ -1,6 +1,6 @@
 {
   "name": "dsh-thesis-format-word-template-thesisfit",
-  "version": "0.1.26",
+  "version": "0.1.27",
   "description": "Thesis format and Word template fitting: fit a thesis or dissertation (.docx) to your school Word template, auto-build table of contents, section page numbers, headers, captions and GB/T 7714 bibliography locally.",
   "homepage": "https://zhiyuanv.com/thesisfit.html",
   "repository": {
