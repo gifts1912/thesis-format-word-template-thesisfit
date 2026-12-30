@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.25 - 2026-12-30
+
+- Record a referred installation on first panel use without requiring an additional task or menu click.
+
 ## 0.1.24 - 2026-12-30
 
 - Drop the template and paper together and resolve ambiguous file selections explicitly.
