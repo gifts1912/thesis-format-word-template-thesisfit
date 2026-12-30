@@ -9,7 +9,7 @@
       "name": "thesisfit",
       "source": "./packages/claude-plugin",
       "description": "Thesis format and Word template fitting: fit a thesis or dissertation to your school's template, build the table of contents, section page numbers, chapter headers and figure captions, format the bibliography and citations to GB/T 7714.",
-      "version": "0.1.31",
+      "version": "0.1.32",
       "author": {
         "name": "Zhiyuan Vision",
         "email": "contact@zhiyuanv.com",
@@ -43,5 +43,5 @@
       ]
     }
   ],
-  "version": "0.1.31"
+  "version": "0.1.32"
 }
