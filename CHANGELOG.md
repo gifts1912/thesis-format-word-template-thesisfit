@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.24 - 2026-12-30
+
+- Drop the template and paper together and resolve ambiguous file selections explicitly.
+
 ## 0.1.22 (2026-12-29)
 
 - Upgrade bilingual ASO display name, search keywords, real-UI documentation, and DeepSeek Harness integration metadata.
